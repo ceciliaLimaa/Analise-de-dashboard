@@ -1,4 +1,4 @@
-# 🧪 QA Dashboard de Vendas
+# 📊 QA Dashboard de Vendas
 
 Projeto desenvolvido como parte de um desafio técnico de habilidades em Quality Assurance.
 
